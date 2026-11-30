@@ -64,7 +64,8 @@ Boston area · [pstrumine@gmail.com](mailto:pstrumine@gmail.com) ·
 * Built and managed the IT infrastructure and financial operations, including
   accounting and regulatory compliance mechanisms.
 * Identified and acted on a new market segment, increasing YoY revenue 150%, and
-  restructured compensation to reduce costs 20% without compromising retention.
+  restructured the compensation package to reduce costs 20% without
+  compromising employee satisfaction or the company's ability to secure talent.
 
 ### eLayaway — Tallahassee, FL
 *Co-Founder and Vice President, Analytics (2006 – 2009)*
@@ -80,8 +81,8 @@ Boston area · [pstrumine@gmail.com](mailto:pstrumine@gmail.com) ·
 ## Education
 
 * **PhD, Applied Economics** — Northeastern University, Boston, MA
-    * Dissertation: evaluation of a health insurance campaign to reduce
-      preeclampsia among pregnant members.
+    * Dissertation on a health insurance campaign to reduce preeclampsia
+      among pregnant members.
 * **MS, Mathematical Finance** — Boston University Graduate School of Management, Boston, MA
 * **BS, Applied Mathematics** — University of Florida, Gainesville, FL
 

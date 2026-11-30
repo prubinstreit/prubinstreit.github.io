@@ -20,14 +20,13 @@ what actually moves an outcome from what merely travels alongside it.
 
 ## Dissertation
 
-**An evaluation of a health insurance campaign to reduce preeclampsia among
-pregnant members** — Northeastern University. The dissertation measured whether
-a payer-run outreach campaign changed a specific clinical outcome for pregnant
-members, which is the same measurement problem I now work on in production.
+My dissertation at Northeastern was on a health insurance campaign to reduce
+preeclampsia among pregnant members — the same problem I now work on in
+production.
 
 ## Background
 
-PhD and MS in Applied Economics, Northeastern University; MS in Mathematical
+PhD in Applied Economics, Northeastern University; MS in Mathematical
 Finance, Boston University. Graduate teaching in health economics,
 information economics and game theory, and statistical analysis in R.
 

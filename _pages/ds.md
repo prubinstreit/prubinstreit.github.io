@@ -48,7 +48,8 @@ then prove what it changed.
 * Built the IT infrastructure and financial operations, including accounting and
   regulatory compliance mechanisms.
 * Identified and acted on a new market segment, growing revenue **150% YoY**, and
-  restructured compensation to cut costs **20%** without hurting retention.
+  restructured the compensation package to cut costs **20%** without
+  compromising employee satisfaction or the company's ability to secure talent.
 
 ### eLayaway — Tallahassee, FL
 **Co-Founder and Vice President, Analytics** (2006 – 2009)

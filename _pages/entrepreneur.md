@@ -16,8 +16,8 @@ Contracted with public and private school systems to provide turnkey operations
 for challenging student populations. I owned all finance and information
 technology: the IT infrastructure, accounting, and regulatory compliance
 mechanisms. Identifying and acting on a new market segment grew revenue **150%
-year over year**, and restructuring compensation cut costs **20%** without hurting
-retention.
+year over year**, and restructuring the compensation package cut costs **20%** without
+compromising employee satisfaction or the company's ability to secure talent.
 
 ## eLayaway — Tallahassee, FL
 **Co-Founder and Vice President, Analytics** (2006 – 2009)
