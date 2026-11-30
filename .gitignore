@@ -1,6 +1,15 @@
+# Jekyll build output
 _site/
-images/posts/*.tex
-images/posts/*.pdf
-images/posts/*.sty
-_source/*_cache
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Ruby
+Gemfile.lock
+vendor/
+
+# macOS
+.DS_Store
+
+# Editors
 .Rproj.user
