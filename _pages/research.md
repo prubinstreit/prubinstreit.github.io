@@ -18,6 +18,13 @@ what actually moves an outcome from what merely travels alongside it.
 * **Measurement and model validation** — building clinical and behavioral models
   that beat published benchmarks on the metrics that matter operationally.
 
+## Dissertation
+
+**An evaluation of a health insurance campaign to reduce preeclampsia among
+pregnant members** — Northeastern University. The dissertation measured whether
+a payer-run outreach campaign changed a specific clinical outcome for pregnant
+members, which is the same measurement problem I now work on in production.
+
 ## Background
 
 PhD and MS in Applied Economics, Northeastern University; MS in Mathematical

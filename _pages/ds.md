@@ -16,6 +16,9 @@ then prove what it changed.
 * Direct end-to-end development, deployment and performance tracking of
   predictive campaign and clinical risk models for self-insured commercial
   products.
+* Build maternity-related campaign and risk models on health insurance claims
+  data linked with demographic and membership records, applying custom
+  risk-adjustment and measuring clinical outcomes such as preeclampsia.
 * Engineer and maintain scalable pipelines — Python DAGs on Airflow, SQL, and
   GCP — to productionize ML workflows and campaign success measurement.
 * Developed and deployed a novel clinical model that improved baseline
@@ -25,6 +28,8 @@ then prove what it changed.
   secured executive buy-in for refreshes that generated a **35% ROI improvement**.
 * Consolidated complex, large-scale analyses into executive summaries that drove
   an **8% YoY operational cost reduction**.
+* Build and lead the cross-functional teams that act on the findings, and mentor
+  the data scientists on them.
 
 ### Mount Ida College — Newton, MA
 **Chair, Senator, and Assistant Professor, Mathematics** (2012 – 2018)

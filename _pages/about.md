@@ -16,7 +16,10 @@ one a model has found.
 I'm currently **Lead Data Scientist at Aetna, a CVS Health Company**, where I own
 maternity-related campaign and clinical risk models end to end: development,
 deployment on GCP, and the measurement that tells the business whether they
-worked.
+worked. The models run on health insurance claims data linked with demographic
+and membership records, apply custom risk-adjustment, and are judged against
+clinical outcomes such as preeclampsia. I build and lead the cross-functional
+teams that act on the findings, and mentor the data scientists on them.
 
 ## Selected results
 
@@ -38,9 +41,15 @@ co-founded Success Schools, which contracted with public and private school
 systems to run turnkey operations for challenging student populations, and
 built the analytics function at eLayaway, an online payments startup.
 
-**PhD, Applied Economics** — Northeastern University.
-**MS, Mathematical Finance** — Boston University Graduate School of Management.
-**BS, Applied Mathematics** — University of Florida.
+## Education
+
+* **PhD, Applied Economics** — Northeastern University. Dissertation: an
+  evaluation of a health insurance campaign to reduce preeclampsia among
+  pregnant members, which is the same problem I now work on in production.
+* **MS, Mathematical Finance** — Boston University Graduate School of Management.
+* **BS, Applied Mathematics** — University of Florida.
+
+## Tools
 
 Python · SQL · R · Spark · scikit-learn · TensorFlow · BigQuery · Vertex AI ·
 Airflow · GCP · Stata · Tableau

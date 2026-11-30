@@ -25,12 +25,15 @@ Boston area · [pstrumine@gmail.com](mailto:pstrumine@gmail.com) ·
 
 ## Experience
 
-**Aetna, a CVS Health Company** — Boston, MA
+### Aetna, a CVS Health Company — Boston, MA
 *Lead Data Scientist (2025 – Present) · Senior Data Scientist (2022 – 2025)*
 
 * Direct end-to-end development, deployment and performance tracking of advanced
   predictive models, producing insights that optimize enterprise decision-making
   and risk analysis.
+* Build maternity-related campaign and risk models on health insurance claims
+  data linked with demographic and membership records, applying custom
+  risk-adjustment processes and measuring clinical outcomes such as preeclampsia.
 * Engineer and maintain scalable data pipelines using Python DAGs (Airflow), SQL
   and GCP to productionize machine learning workflows and success measurement.
 * Developed and deployed a novel analytical model that improved baseline
@@ -40,8 +43,10 @@ Boston area · [pstrumine@gmail.com](mailto:pstrumine@gmail.com) ·
   35% improvement in ROI.
 * Consolidated complex, large-scale analyses into clear executive summaries,
   driving an 8% YoY operational cost reduction.
+* Build and lead the cross-functional teams that act on these findings, and
+  mentor data scientists.
 
-**Mount Ida College** — Newton, MA
+### Mount Ida College — Newton, MA
 *Chair, Senator, and Assistant Professor, Mathematics (2012 – 2018)*
 
 * Directed a 10-faculty mathematics department, serving as technical leader and
@@ -50,7 +55,7 @@ Boston area · [pstrumine@gmail.com](mailto:pstrumine@gmail.com) ·
 * Designed and modernized the curriculum to integrate foundational machine
   learning, applied statistics and data science principles.
 
-**Success Schools** — Philadelphia, PA
+### Success Schools — Philadelphia, PA
 *Co-Founder and Chief Data Officer (2010 – 2012)*
 
 * Co-founded a startup contracting with public and private school systems to
@@ -61,7 +66,7 @@ Boston area · [pstrumine@gmail.com](mailto:pstrumine@gmail.com) ·
 * Identified and acted on a new market segment, increasing YoY revenue 150%, and
   restructured compensation to reduce costs 20% without compromising retention.
 
-**eLayaway** — Tallahassee, FL
+### eLayaway — Tallahassee, FL
 *Co-Founder and Vice President, Analytics (2006 – 2009)*
 
 * Established and led the advanced analytics function for an online payments
@@ -75,6 +80,8 @@ Boston area · [pstrumine@gmail.com](mailto:pstrumine@gmail.com) ·
 ## Education
 
 * **PhD, Applied Economics** — Northeastern University, Boston, MA
+    * Dissertation: evaluation of a health insurance campaign to reduce
+      preeclampsia among pregnant members.
 * **MS, Mathematical Finance** — Boston University Graduate School of Management, Boston, MA
 * **BS, Applied Mathematics** — University of Florida, Gainesville, FL
 
