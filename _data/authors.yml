@@ -1,18 +1,10 @@
 # Authors
+# Used by archive and comment includes when a page sets `author:` in its
+# front matter. The site-wide default author lives in _config.yml.
 
-Name Name:
-  name        : "Name Name"
-  uri         : "http://name.com"
-  email       : "name@name.com"
-  bio         : "This is the first name."
-  avatar      : "bio-photo-2.jpg"
-  twitter     : "name"
-  google_plus : "Name"
-
-Name2 Name2:
-  name        : "Name2 Name2"
-  email       : "name2@name2.com"
-  bio         : "I ordered what?"
-  avatar      : "bio-photo.jpg"
-  twitter     : "name2"
-  google_plus : "Name"
+Philip Strumine:
+  name   : "Philip Strumine"
+  uri    : "https://prubinstreit.github.io"
+  email  : "pstrumine@gmail.com"
+  bio    : "Economist dba Data Scientist"
+  avatar : "profile.png"

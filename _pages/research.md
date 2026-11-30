@@ -3,14 +3,27 @@ layout: archive
 title: "Research"
 permalink: /research/
 author_profile: true
-header:
-  #og_image: "research/ecdf.png"
 ---
 
-My research centers around thoughtful analysis of causal mechanisms in various environments.
+My research centers on the thoughtful analysis of causal mechanisms — separating
+what actually moves an outcome from what merely travels alongside it.
 
+## Interests
 
+* **Applied causal inference** — estimating the true effect of a program or
+  campaign where randomization isn't available, and quantifying how much of a
+  measured result is real.
+* **Health economics** — maternal and clinical risk, care utilization, and the
+  measurement of intervention value in a payer setting.
+* **Measurement and model validation** — building clinical and behavioral models
+  that beat published benchmarks on the metrics that matter operationally.
 
-## Donor Traits Evolve
-  <iframe src="https://plotly-animated-scraper.herokuapp.com" width="860px" height="720px"></iframe>
-  [Link to Interactive](https://plotly-animated-scraper.herokuapp.com)
+## Background
+
+PhD (ABD) and MS in Applied Economics, Northeastern University; MS in
+Mathematical Finance, Boston University. Graduate teaching in health economics,
+information economics and game theory, and statistical analysis in R.
+
+Selected applied work is described on the
+[Data Science](/ds/) page, and code lives on
+[GitHub](https://github.com/prubinstreit).

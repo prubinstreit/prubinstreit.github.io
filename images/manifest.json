@@ -1,11 +1,17 @@
 {
-	"name": "Rob Williams",
+	"name": "Philip Strumine",
+	"short_name": "P. Strumine",
 	"icons": [
 		{
-			"src": "\/images\/android-chrome-192x192.png?v=M44lzPylqQ",
+			"src": "/images/android-chrome-192x192.png?v=20201130",
 			"sizes": "192x192",
-			"type": "image\/png",
+			"type": "image/png",
 			"density": 4
+		},
+		{
+			"src": "/images/android-chrome-512x512.png?v=20201130",
+			"sizes": "512x512",
+			"type": "image/png"
 		}
 	]
 }
