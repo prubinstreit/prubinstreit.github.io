@@ -37,18 +37,25 @@ INK = (0x11 / 255, 0x11 / 255, 0x11 / 255)
 TEXT = (0x33 / 255, 0x33 / 255, 0x33 / 255)
 MUTED = (0x55 / 255, 0x55 / 255, 0x55 / 255)
 LINK = (0x00 / 255, 0x56 / 255, 0xB3 / 255)
-RULE = (0.80, 0.80, 0.80)
+RULE = (0.20, 0.20, 0.20)  # measured off the original: #333333
 
 # ── vertical rhythm, measured off the original ───────────────────────────
-GAP_AFTER_RULE = 9.6
+RULE_BELOW_HEADING = 8.9
+RULE_TO_BODY = 17.5
 GAP_BEFORE_SECTION = 26.4
 GAP_BETWEEN_BULLETS = 3.0
 GAP_EMPLOYER_TO_TITLE = 14.6
 GAP_TITLE_TO_BULLETS = 19.2
 GAP_BETWEEN_JOBS = 26.0
 
-CONTACT = [("Swampscott, MA · pstrumine@gmail.com · ", MUTED, REG, None),
-           ("prubinstreit.github.io", LINK, REG, "https://prubinstreit.github.io")]
+CONTACT = [
+    ("Swampscott, MA \u00b7 pstrumine@gmail.com \u00b7 ", MUTED, REG, None),
+    ("prubinstreit.github.io", LINK, REG, "https://prubinstreit.github.io"),
+    (" \u00b7 ", MUTED, REG, None),
+    ("LinkedIn", LINK, REG, "https://www.linkedin.com/in/philip-strumine/"),
+    (" \u00b7 ", MUTED, REG, None),
+    ("GitHub", LINK, REG, "https://github.com/prubinstreit"),
+]
 
 SUMMARY = (
     "Data science leader with a PhD in Applied Economics and an MS in Mathematical "
@@ -227,19 +234,19 @@ class Resume:
             x += tw
         self.y = 119.2
 
-    def section(self, title: str) -> None:
-        self._room(13 + GAP_AFTER_RULE + LEAD)
+    def _heading(self, title: str) -> None:
         self._line(LEFT, title, BOLD, 13, INK)
-        rule_y = self.y + 5.6
+        rule_y = self.y + RULE_BELOW_HEADING
         self.page.draw_line((LEFT, rule_y), (RIGHT, rule_y), color=RULE, width=0.8)
-        self.y = rule_y + GAP_AFTER_RULE + BODY
+        self.y = rule_y + RULE_TO_BODY
+
+    def section(self, title: str) -> None:
+        self._room(RULE_BELOW_HEADING + RULE_TO_BODY + LEAD)
+        self._heading(title)
 
     def build(self) -> pymupdf.Document:
         self.header()
-        self._line(LEFT, "LEAD DATA SCIENTIST & APPLIED ECONOMIST", BOLD, 13, INK)
-        rule_y = self.y + 5.6
-        self.page.draw_line((LEFT, rule_y), (RIGHT, rule_y), color=RULE, width=0.8)
-        self.y = rule_y + GAP_AFTER_RULE + BODY
+        self._heading("LEAD DATA SCIENTIST & APPLIED ECONOMIST")
 
         self.paragraph(SUMMARY, LEFT, WIDTH)
         self.y += GAP_BEFORE_SECTION
