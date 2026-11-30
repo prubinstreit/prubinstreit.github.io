@@ -121,6 +121,7 @@ include:
   - files
 exclude:
   - .bundle
+  - scripts
   - .jekyll-cache
   - .sass-cache
   - Gemfile
