@@ -1,21 +1,32 @@
 ---
 permalink: /entrepreneur/
 title: "Entrepreneurship"
+excerpt: "Co-founded two startups: Success Schools and eLayaway."
+author_profile: true
 ---
 
-Passion for start-ups with the flexibility to adapt to opportunities.
+I've co-founded two companies and run the data and finance side of both. Start-up
+work is where I learned to make decisions on incomplete information and to build
+analytics that pay for themselves.
 
-## Co-Founder and Chief Data Officer - Success Schools
-* Co-founded startup that contracted with public and private school systems to provide turnkey operations 
-for challenging student populations. Oversaw all finance and information technology. Developed and 
-managed startup’s IT infrastructure and financial operations, including accounting and regulatory 
-compliance mechanisms.
+## Success Schools — Philadelphia, PA
+**Co-Founder and Chief Data Officer** (2010 – 2012)
 
-## Vice President of Analytics - eLayaway
-* Established advanced analytics function for online payments startup company, including building 
-eLayway’s analytical engine. Analyzed future revenue and cost streams. Leveraged insights to develop 
-finance optimization strategies.
+Contracted with public and private school systems to provide turnkey operations
+for challenging student populations. I owned all finance and information
+technology: the IT infrastructure, accounting, and regulatory compliance
+mechanisms. Identifying and acting on a new market segment grew revenue **150%
+year over year**, and restructuring compensation cut costs **20%** without hurting
+retention.
 
+## eLayaway — Tallahassee, FL
+**Co-Founder and Vice President, Analytics** (2006 – 2009)
 
+Established the advanced analytics function for an online payments startup and
+architected its core analytical engine for revenue and cost modeling. Custom
+pipelines for customer analysis and behavior forecasting raised the ROI of
+annual marketing initiatives by over **27%**, and adding live website analytics to
+investor presentations helped increase angel investment capital **7%** in a year.
 
-
+Full history on the [Résumé](/resume/); technical detail on the
+[Data Science](/ds/) page.

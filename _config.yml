@@ -7,12 +7,11 @@
 
 
 # Site Settings
-google_analytics         :  G-71DR3PCQ91
 locale                   : "en-US"
 title                    : "Philip Strumine"
 title_separator          : "-"
 name                     : &name "Philip Strumine"
-description              : &description "Full Stack Data Scientist"
+description              : &description "Lead Data Scientist & Applied Economist"
 url                      : https://prubinstreit.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "prubinstreit/prubinstreit.github.io"
@@ -79,7 +78,7 @@ social:
 author:
   name             : "Philip Strumine"
   avatar           : "profile.png"
-  bio              : "Economist dba Data Scientist"
+  bio              : "Lead Data Scientist & Applied Economist"
   location         : "Boston, MA"
   employer         :
   pubmed           :

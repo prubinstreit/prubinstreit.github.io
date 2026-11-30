@@ -15,7 +15,7 @@ The dashboard below is generated from my own flight records. A Python pipeline
 ([`flight_history`](https://github.com/prubinstreit)) parses flight events out of
 my calendar export (`.ics`), geocodes each airport, and draws the great‑circle
 route for every leg using **Folium/Leaflet**. The version shown here is the
-mobile‑optimized build from **July 21, 2026**, covering trips from **2006–2027**.
+mobile‑optimized build from **August 23, 2026**, covering trips from **2006–2027**.
 
 <div style="width: 100%; max-width: 1000px; margin: 1.5em auto;">
   <iframe

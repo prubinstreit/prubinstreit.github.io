@@ -1,15 +1,50 @@
 ---
 permalink: /
-title: "About me"
-excerpt: "About me"
+title: "Lead Data Scientist & Applied Economist"
+excerpt: "Lead Data Scientist at Aetna, a CVS Health Company. PhD in Applied Economics. I build production models and measure what they are actually worth."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
-I am an advanced data science expert with a strong commitment to leveraging analysis to positively impact people, processes, and profits. My journey has taken me through diverse roles and industries, where I have consistently demonstrated my ability to provide collaborative leadership, unrelenting curiosity, and data-informed strategies essential for success. My academic foundation includes a PhD ABD and MS in Applied Economics from Northeastern University, an MS in Mathematical Finance from Boston University, and a BS in Mathematics with a Minor in Business Administration from the University of Florida. My technical proficiency encompasses a wide range of tools, including Python, SQL, R, Stata, Git, MATLAB, BigQuery, Vertex AI, Tableau, Hadoop, and Excel.
 
-Throughout my career, I have held significant roles that allowed me to hone my expertise and drive impactful results. As the Lead Data Scientist at Aetna, a CVS Health Company, I led maternity-related campaign measurement efforts and turned underperforming campaigns into profit generators through causal inference. My tenure as Chair of the Mathematics Department at Mount Ida College saw me lead a team of professors, revamping the business mathematics curriculum for online management and access. Additionally, as Chief Data Officer at Success Schools, I co-founded a startup to provide turnkey operations for challenging student populations, overseeing IT infrastructure and financial operations while boosting revenue by 150% year-over-year.
+I build and ship production machine-learning systems, and I measure what they
+are actually worth. My training is in econometrics, so I care about the
+difference between a correlation and a causal effect — and about proving which
+one a model has found.
 
-In my role as Vice President of Analytics at eLayaway, I established an advanced analytics function, built the company's analytical engine, and performed advanced customer analysis to enhance marketing effectiveness. My efforts led to a 7% increase in angel investment capital within a year. I pride myself on remaining agile, fostering innovation, and cultivating collaborative team environments. My career is driven by a passion for uncovering causal processes and using data to create meaningful change, whether through enhancing educational systems, optimizing business strategies, or improving health outcomes.
+I'm currently **Lead Data Scientist at Aetna, a CVS Health Company**, where I own
+maternity-related campaign and clinical risk models end to end: development,
+deployment on GCP, and the measurement that tells the business whether they
+worked.
 
+## Selected results
+
+* **+12% specificity** on a novel clinical model, outperforming the previous
+  research-backed benchmark.
+* **+35% ROI** after assessing two campaigns previously considered unmeasurable
+  and securing cross-functional buy-in to refresh them.
+* **−8% YoY operating cost**, by consolidating sprawling campaign analyses into
+  one executive summary leaders could act on.
+* **+150% YoY revenue** at Success Schools, a startup I co-founded and ran data
+  and finance for.
+
+## Background
+
+Before industry I chaired the Mathematics Department at Mount Ida College,
+leading a 10-faculty team and rebuilding the business mathematics curriculum
+around applied statistics and machine learning for online delivery. Earlier I
+co-founded Success Schools, which contracted with public and private school
+systems to run turnkey operations for challenging student populations, and
+built the analytics function at eLayaway, an online payments startup.
+
+**PhD, Applied Economics** — Northeastern University.
+**MS, Mathematical Finance** — Boston University Graduate School of Management.
+**BS, Applied Mathematics** — University of Florida.
+
+Python · SQL · R · Spark · scikit-learn · TensorFlow · BigQuery · Vertex AI ·
+Airflow · GCP · Stata · Tableau
+
+[Résumé](/resume/) · [Projects](/projects/) · [Data Science](/ds/) ·
+[GitHub](https://github.com/prubinstreit) ·
+[LinkedIn](https://www.linkedin.com/in/philip-strumine/)

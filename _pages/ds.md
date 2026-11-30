@@ -1,61 +1,75 @@
 ---
 permalink: /ds/
 title: "Data Science"
+excerpt: "Production ML, causal inference and measurement across healthcare, education and payments."
+author_profile: true
 ---
 
-# Expertise
+I combine production engineering with econometrics: build the model, ship it,
+then prove what it changed.
 
-Passion for start-ups with the flexibility to adapt to opportunities. I combine advanced analytical skills with business acumen to drive data-informed decision making across organizations.
+## Professional experience
 
-## Professional Experience
+### Aetna, a CVS Health Company — Boston, MA
+**Lead Data Scientist** (2025 – Present) · **Senior Data Scientist** (2022 – 2025)
 
-### Lead Data Scientist – Aetna, a CVS Health Company 
-#### Senior Data Scientist – Aetna, a CVS Health Company
-* Led the development, deployment, and performance tracking of maternity-related campaign and risk models.
-* Implemented scalable SQL models deployed by Python DAG leveraging frameworks such as scikit-learn and GCP to
-enhance campaign success measurement and product impact
-* Developed, deployed and owned a novel, clinical model that outperformed all previous clinical research-backed
-results by improving specificity by 12%
-* Assessed value of two previously unmeasurable campaigns and then achieved full buy-in from many verticals to
-initiate refreshes for both campaigns leading to 35% ROI
-* Consolidated numerous complex campaign analyses into a simple-to-understand executive summary leading to YoY
-cost reduction of 8%
+* Direct end-to-end development, deployment and performance tracking of
+  predictive campaign and clinical risk models for self-insured commercial
+  products.
+* Engineer and maintain scalable pipelines — Python DAGs on Airflow, SQL, and
+  GCP — to productionize ML workflows and campaign success measurement.
+* Developed and deployed a novel clinical model that improved baseline
+  specificity by **12%**, outperforming previous industry-standard research
+  methods.
+* Led cross-functional work to value two previously unmeasurable campaigns and
+  secured executive buy-in for refreshes that generated a **35% ROI improvement**.
+* Consolidated complex, large-scale analyses into executive summaries that drove
+  an **8% YoY operational cost reduction**.
 
-### Co-Founder and Chief Data Officer - Success Schools
-* Co-founded startup that contracted with public and private school systems to provide turnkey operations 
-for challenging student populations. Oversaw all finance and information technology. Developed and 
-managed startup's IT infrastructure and financial operations, including accounting and regulatory 
-compliance mechanisms.
-* Boosted revenue by 150% year-over-year through data-driven operational improvements
-* Implemented comprehensive data collection systems to track student performance and program effectiveness
+### Mount Ida College — Newton, MA
+**Chair, Senator, and Assistant Professor, Mathematics** (2012 – 2018)
 
-### Vice President of Analytics - eLayaway
-* Established advanced analytics function for online payments startup company, including building 
-eLayway's analytical engine. Analyzed future revenue and cost streams. Leveraged insights to develop 
-finance optimization strategies.
-* Performed advanced customer analysis to enhance marketing effectiveness and customer retention
-* Contributed to 7% increase in angel investment capital within one year through data-backed growth projections
+* Directed a 10-faculty mathematics department as technical lead and subject
+  matter expert, owning administrative operations and strategic planning.
+* Modernized the curriculum to integrate applied statistics, foundational
+  machine learning and data science, delivered through adaptive online platforms.
 
-## Technical Skills
+### Success Schools — Philadelphia, PA
+**Co-Founder and Chief Data Officer** (2010 – 2012)
 
-* **Programming Languages**: Python, R, SQL, MATLAB, C, C++, BASH
-* **Python Libraries**: Spark, TensorFlow, Dash, Pandas, SciKit Learn, Selenium, Plotly, Seaborn
-* **R Packages**: Tidyverse, Shiny, Stargazer
-* **Data Visualization**: Tableau, ggplot2, matplotlib, seaborn, Plotly
-* **Machine Learning**: Regression, Classification, Clustering, Time Series Analysis, BigQueryML
-* **Big Data Technologies**: Hadoop, BigQuery, Spark
-* **Cloud & DevOps**: Google Cloud (Vertex AI, Vertex AI Pipelines), AWS, Jenkins, Airflow
-* **Statistical Software**: Stata, SPSS, Mathematica
-* **Other Tools**: Git, Excel
+* Co-founded a startup contracting with public and private school systems to
+  provide turnkey operations for challenging student populations; owned all
+  finance and information technology.
+* Built the IT infrastructure and financial operations, including accounting and
+  regulatory compliance mechanisms.
+* Identified and acted on a new market segment, growing revenue **150% YoY**, and
+  restructured compensation to cut costs **20%** without hurting retention.
 
-## Data Science Approach
+### eLayaway — Tallahassee, FL
+**Co-Founder and Vice President, Analytics** (2006 – 2009)
 
-I believe in using data science to create meaningful impact by:
-* Uncovering causal relationships rather than just correlations
-* Translating complex analytical findings into actionable business insights
-* Building scalable data solutions that grow with organizational needs
-* Fostering data literacy across teams and departments
+* Established the advanced analytics function for an online payments startup and
+  architected its core analytical engine for revenue and cost modeling.
+* Built custom pipelines to analyze and forecast customer behavior, raising the
+  ROI of annual marketing initiatives by over **27%**.
+* Increased angel investment capital **7%** in one year by adding live website
+  analytics to investor presentations.
 
+## Technical skills
 
+| Area | Tools |
+|---|---|
+| **Languages** | Python, SQL, R, C++, BASH, MATLAB |
+| **ML & stats** | scikit-learn, TensorFlow, Spark, causal inference, A/B testing, econometrics, operations research |
+| **Data engineering & cloud** | GCP, BigQuery, Vertex AI, Airflow (Python DAGs), Jenkins, CI/CD, Hadoop |
+| **Visualization** | Tableau, Plotly, Dash, ggplot2, matplotlib, seaborn |
+| **Other** | Git, Stata, Mathematica, Excel |
 
+## How I work
 
+* Uncover causal relationships, not just correlations.
+* Translate analytical findings into decisions a business will actually make.
+* Build data solutions that scale past the first deployment.
+* Raise data literacy across the teams I work with.
+
+See [Projects](/projects/) for code, or the [Résumé](/resume/) for the short version.
