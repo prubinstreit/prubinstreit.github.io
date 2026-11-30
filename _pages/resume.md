@@ -12,8 +12,8 @@ redirect_from:
 
 ## Lead Data Scientist & Applied Economist
 
-Data science leader with a PhD in Applied Economics and an MS in Mathematical
-Finance, specializing in building and scaling production-ready machine learning
+Data science leader with a PhD and MS in Applied Economics and an MS in
+Mathematical Finance, specializing in building and scaling production-ready machine learning
 solutions. Track record in predictive modeling, causal inference and statistical
 analysis to drive business strategy and measure ROI. Experienced engineering
 scalable cloud pipelines, leading cross-functional technical teams, and
@@ -83,6 +83,7 @@ Boston area · [pstrumine@gmail.com](mailto:pstrumine@gmail.com) ·
 * **PhD, Applied Economics** — Northeastern University, Boston, MA
     * Dissertation on a health insurance campaign to reduce preeclampsia
       among pregnant members.
+* **MS, Applied Economics** — Northeastern University, Boston, MA
 * **MS, Mathematical Finance** — Boston University Graduate School of Management, Boston, MA
 * **BS, Applied Mathematics** — University of Florida, Gainesville, FL
 

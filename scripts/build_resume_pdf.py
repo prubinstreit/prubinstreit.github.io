@@ -49,7 +49,7 @@ GAP_TITLE_TO_BULLETS = 19.2
 GAP_BETWEEN_JOBS = 26.0
 
 CONTACT = [
-    ("Swampscott, MA \u00b7 pstrumine@gmail.com \u00b7 ", MUTED, REG, None),
+    ("Boston area \u00b7 pstrumine@gmail.com \u00b7 ", MUTED, REG, None),
     ("prubinstreit.github.io", LINK, REG, "https://prubinstreit.github.io"),
     (" \u00b7 ", MUTED, REG, None),
     ("LinkedIn", LINK, REG, "https://www.linkedin.com/in/philip-strumine/"),
@@ -58,8 +58,9 @@ CONTACT = [
 ]
 
 SUMMARY = (
-    "Data science leader with a PhD in Applied Economics and an MS in Mathematical "
-    "Finance, specializing in building and scaling production-ready machine learning "
+    "Data science leader with a PhD and MS in Applied Economics and an MS in "
+    "Mathematical Finance, specializing in building and scaling production-ready machine "
+    "learning "
     "solutions. Track record in predictive modeling, causal inference and statistical "
     "analysis to drive business strategy and measure ROI. Experienced engineering "
     "scalable cloud pipelines, leading cross-functional technical teams, and translating "
@@ -137,6 +138,7 @@ JOBS = [
 EDUCATION = [
     ("PhD, Applied Economics", "\u2014 Northeastern University, Boston, MA",
      "Dissertation on a health insurance campaign to reduce preeclampsia among pregnant members."),
+    ("MS, Applied Economics", "\u2014 Northeastern University, Boston, MA", None),
     ("MS, Mathematical Finance",
      "\u2014 Boston University Graduate School of Management, Boston, MA", None),
     ("BS, Applied Mathematics", "\u2014 University of Florida, Gainesville, FL", None),

@@ -46,6 +46,7 @@ built the analytics function at eLayaway, an online payments startup.
 * **PhD, Applied Economics** — Northeastern University. Dissertation on a
   health insurance campaign to reduce preeclampsia among pregnant members,
   which is the same problem I now work on in production.
+* **MS, Applied Economics** — Northeastern University.
 * **MS, Mathematical Finance** — Boston University Graduate School of Management.
 * **BS, Applied Mathematics** — University of Florida.
 

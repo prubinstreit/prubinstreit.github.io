@@ -26,8 +26,8 @@ production.
 
 ## Background
 
-PhD in Applied Economics, Northeastern University; MS in Mathematical
-Finance, Boston University. Graduate teaching in health economics,
+PhD and MS in Applied Economics, Northeastern University; MS in
+Mathematical Finance, Boston University. Graduate teaching in health economics,
 information economics and game theory, and statistical analysis in R.
 
 Selected applied work is described on the
