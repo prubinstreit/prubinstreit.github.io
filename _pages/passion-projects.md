@@ -65,3 +65,15 @@ mobile‑optimized build from **December 22, 2026**, covering trips from **2006�
 
 The full source and generator script live in my
 [GitHub repositories](https://github.com/prubinstreit).
+
+## Flight globe animator
+
+A companion to the map: it plays my 2026 flights back on a spinning globe, with a
+postcard at each stop. You can also type in your own route and export the
+animation as an MP4 or GIF.
+
+<p style="text-align:center;">
+  <a href="/files/html/flight_animator.html" target="_blank" rel="noopener">
+    Open the full‑screen flight globe animator ↗
+  </a>
+</p>
