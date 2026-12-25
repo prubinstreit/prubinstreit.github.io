@@ -1,7 +1,7 @@
 # prubinstreit.github.io
 
 Personal site of Philip Strumine — Lead Data Scientist & Applied Economist.
-Live at **<https://prubinstreit.github.io>**.
+Live at **<https://philipstrumine.com>**.
 
 Built with Jekyll and served by GitHub Pages. Every push to `master` triggers a
 Pages build automatically; there is no deploy step and no staging environment,
