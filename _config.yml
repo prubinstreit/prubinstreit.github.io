@@ -12,7 +12,7 @@ title                    : "Philip Strumine"
 title_separator          : "-"
 name                     : &name "Philip Strumine"
 description              : &description "Lead Data Scientist & Applied Economist"
-url                      : https://prubinstreit.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://philipstrumine.com    # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "prubinstreit/prubinstreit.github.io"
 teaser                   : # filename of a fallback teaser image in /images/

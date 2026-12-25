@@ -50,7 +50,7 @@ GAP_BETWEEN_JOBS = 26.0
 
 CONTACT = [
     ("Boston area \u00b7 pstrumine@gmail.com \u00b7 ", MUTED, REG, None),
-    ("prubinstreit.github.io", LINK, REG, "https://prubinstreit.github.io"),
+    ("philipstrumine.com", LINK, REG, "https://philipstrumine.com"),
     (" \u00b7 ", MUTED, REG, None),
     ("LinkedIn", LINK, REG, "https://www.linkedin.com/in/philip-strumine/"),
     (" \u00b7 ", MUTED, REG, None),
