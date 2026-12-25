@@ -37,12 +37,12 @@ mobile‑optimized build from **December 22, 2026**, covering trips from **2006�
 ### What the map shows
 
 * **Passport summary tiles** — a headline row totals the journey at a glance:
-  **450 flights**, **534,070 miles** flown, **58d 21h** of airtime, and
-  **100 distinct airports** visited.
-* **Countries visited** — a flag strip tallies the **47 countries** I've touched
+  **472 flights**, **555,553 miles** flown, **61d 9h** of airtime, and
+  **109 distinct airports** visited.
+* **Countries visited** — a flag strip tallies the **51 countries** I've touched
   down in, from Argentina to the United States.
 * **Routes flown** — each line is one flight segment drawn along the
-  great‑circle path between its origin and destination airport (~200 segments
+  great‑circle path between its origin and destination airport (~220 segments
   across **30+ airlines**), fanning out from my U.S. hubs to Europe, the Middle
   East, and Asia.
 * **Airports** — sized markers sit at every airport I've departed from or arrived
