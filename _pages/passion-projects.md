@@ -15,11 +15,11 @@ The dashboard below is generated from my own flight records. A Python pipeline
 ([`flight_history`](https://github.com/prubinstreit)) parses flight events out of
 my calendar export (`.ics`), geocodes each airport, and draws the great‑circle
 route for every leg using **Folium/Leaflet**. The version shown here is the
-mobile‑optimized build from **August 23, 2026**, covering trips from **2006–2027**.
+mobile‑optimized build from **December 22, 2026**, covering trips from **2006–2027**.
 
 <div style="width: 100%; max-width: 1000px; margin: 1.5em auto;">
   <iframe
-    src="/files/html/routes_map_20260823_mobile2.html"
+    src="/files/html/routes_map_20261222_mobile2.html"
     title="Interactive map of Philip Strumine's personal flight history"
     width="100%"
     height="640"
@@ -29,7 +29,7 @@ mobile‑optimized build from **August 23, 2026**, covering trips from **2006–
 </div>
 
 <p style="text-align:center;">
-  <a href="/files/html/routes_map_20260823_mobile2.html" target="_blank" rel="noopener">
+  <a href="/files/html/routes_map_20261222_mobile2.html" target="_blank" rel="noopener">
     Open the full‑screen interactive map ↗
   </a>
 </p>
@@ -51,7 +51,7 @@ mobile‑optimized build from **August 23, 2026**, covering trips from **2006–
   the carrier (e.g. United, Qatar Airways, Singapore Airlines) and the specific
   aircraft type flown (e.g. Airbus A350, A321, Boeing widebodies).
 * **Interactivity** — pan, zoom, and click directly in the embedded frame, all
-  drawn over a clean CartoDB "light" basemap so the routes stay the visual focus.
+  drawn over a dark gray Esri basemap so the routes stay the visual focus.
 
 ### How it's built
 
