@@ -41,7 +41,7 @@ via Stargazer.
 A pipeline that turns twenty years of calendar exports into an interactive map:
 it parses flight events out of `.ics` files, geocodes each airport, enriches legs
 with airline and aircraft metadata, and renders great-circle routes to a
-self-contained HTML map. 450 flights, 534,070 miles, 100 airports, 47 countries.
+self-contained HTML map. 472 flights, 555,553 miles, 109 airports, 51 countries.
 
 [Explore the interactive map](/passion-projects/) ·
 [Published output on GitHub](https://github.com/prubinstreit/flight-map)
