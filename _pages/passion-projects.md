@@ -24,7 +24,7 @@ animation as an MP4 or GIF.
 ## ✈️ Flight Passport — Personal Flight History Map
 
 The dashboard below is generated from my own flight records. A Python pipeline
-([`flight_history`](https://github.com/prubinstreit)) parses flight events out of
+(`flight_history`) parses flight events out of
 my calendar export (`.ics`), geocodes each airport, and draws the great‑circle
 route for every leg using **Folium/Leaflet**. The version shown here is the
 mobile‑optimized build from **December 22, 2026**, covering trips from **2006–2027**.
